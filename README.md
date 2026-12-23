@@ -18,7 +18,7 @@ If the connector says the shopper needs to open the app, open the Loonie Pincher
 
 ## Data and privacy
 
-The connector keeps the shopper's account, list, saved stores and usage counts. It does not keep conversation text. See the privacy policy at https://looniepincher.ca/privacy.html (page). Questions: hello@looniepinchers.ca.
+The connector keeps the shopper's account, list, saved stores and usage counts. It does not keep conversation text. Privacy policy: https://looniepincher.ca/privacy.html and questions: hello@looniepinchers.ca.
 
 ## License
 
