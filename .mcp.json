@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "loonie-pinchers": { "type": "http", "url": "https://mcp.looniepincher.ca/" }
+  }
+}
