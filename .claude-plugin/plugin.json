@@ -3,8 +3,20 @@
   "displayName": "Loonie Pinchers",
   "version": "1.0.0",
   "description": "Compare Greater Toronto Area grocery prices, flyer deals and price history with Loonie Pinchers, a free volunteer-run price service.",
-  "author": { "name": "Loonie Pinchers", "email": "hello@looniepinchers.ca", "url": "https://looniepincher.ca" },
+  "author": {
+    "name": "Loonie Pinchers",
+    "email": "hello@looniepinchers.ca",
+    "url": "https://looniepincher.ca"
+  },
   "homepage": "https://mcp.looniepincher.ca/",
   "license": "MIT",
-  "keywords": ["groceries", "prices", "flyers", "toronto", "gta", "canada"]
+  "keywords": [
+    "groceries",
+    "prices",
+    "flyers",
+    "toronto",
+    "gta",
+    "canada"
+  ],
+  "privacyPolicyUrl": "https://looniepincher.ca/privacy.html"
 }
